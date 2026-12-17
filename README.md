@@ -1,4 +1,4 @@
-# Open Anesthesia 4D — Transparent Reality Lab
+# Open Anesthesia 3D — Transparent Reality Lab
 
 Free, zero-login, offline-capable web simulator for anaesthesia teaching and residency training:
 a see-through 3D workstation (layout of a machine used in Moroccan hospitals, no logos) with six ventilator drive types, a circle breathing
